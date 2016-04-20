@@ -1,4 +1,4 @@
-https://wireframe.cc/TUEneX - страница курса (не изменяйте!!!)
+https://wireframe.cc/TUEneX - страница курса (не изменяйте! можно `ctrl+a`, `ctrl+c` и в новый вайрфрэйм `ctrl+v`)
 
 Описание словами:
 
