@@ -1,1 +1,1 @@
-![main page layout](https://files.slack.com/files-pri/T0MDR88Q1-F12NDC4PR/20160421_224424.png)
+![main page layout](http://s31.postimg.org/dp4festbv/maket_nastya.png)
