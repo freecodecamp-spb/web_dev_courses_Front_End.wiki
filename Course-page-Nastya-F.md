@@ -1,1 +1,1 @@
-![main page layout](https://freecodecamp-spb.slack.com/files/filinova/F12NDC4PR/20160421_224424.png)
+![main page layout](https://files.slack.com/files-pri/T0MDR88Q1-F12NDC4PR/20160421_224424.png)
