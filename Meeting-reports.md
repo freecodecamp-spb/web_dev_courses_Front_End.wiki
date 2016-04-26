@@ -1,4 +1,4 @@
-__* [Sample report](https://github.com/freecodecamp-spb/web-dev-cources/wiki/sample-report)
+* [Sample report](https://github.com/freecodecamp-spb/web-dev-cources/wiki/sample-report)
 
 ***
 
