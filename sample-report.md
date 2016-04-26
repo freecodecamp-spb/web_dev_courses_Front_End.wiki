@@ -1,7 +1,6 @@
-### # **Participants**
+### **Participants**
 * 
-*
-*
+
 
 ***
 
