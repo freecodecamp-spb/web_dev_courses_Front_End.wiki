@@ -26,6 +26,6 @@
 ***
 
 ## Bugs/Errors
-В Ubuntu перед тем, как корректно азарботал мониторинг файлов с помощью модуля nodemon, мне пришлосы выполнить:
+В Ubuntu перед тем, как корректно заработал мониторинг файлов с помощью модуля nodemon, мне пришлось выполнить:
 
 `echo fs.inotify.max_user_watches=524298 | sudo tee -a /etc/sysctl.conf && sudo sysctl -p`
