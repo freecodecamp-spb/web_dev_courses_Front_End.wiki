@@ -1,6 +1,6 @@
 # Добро пожаловать на wiki FreeCodeCamp Санкт-Петербург!
-## Идеология:
-[Основные принципы](https://github.com/freecodecamp-spb/web-dev-cources/wiki/%D0%98%D0%B4%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F)  
+## Основные принципы:
+(https://github.com/freecodecamp-spb/web-dev-cources/wiki/%D0%98%D0%B4%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F)  
 
 ## Документация по текущим проектам:
 #### Онлайн каталог курсов веб-разработчиков:
